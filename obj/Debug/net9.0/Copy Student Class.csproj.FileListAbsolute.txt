@@ -1,0 +1,14 @@
+C:\Users\Meta Store\source\repos\Copy Student Class\Copy Student Class\bin\Debug\net9.0\Copy Student Class.exe
+C:\Users\Meta Store\source\repos\Copy Student Class\Copy Student Class\bin\Debug\net9.0\Copy Student Class.deps.json
+C:\Users\Meta Store\source\repos\Copy Student Class\Copy Student Class\bin\Debug\net9.0\Copy Student Class.runtimeconfig.json
+C:\Users\Meta Store\source\repos\Copy Student Class\Copy Student Class\bin\Debug\net9.0\Copy Student Class.dll
+C:\Users\Meta Store\source\repos\Copy Student Class\Copy Student Class\bin\Debug\net9.0\Copy Student Class.pdb
+C:\Users\Meta Store\source\repos\Copy Student Class\Copy Student Class\obj\Debug\net9.0\Copy Student Class.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Meta Store\source\repos\Copy Student Class\Copy Student Class\obj\Debug\net9.0\Copy Student Class.AssemblyInfoInputs.cache
+C:\Users\Meta Store\source\repos\Copy Student Class\Copy Student Class\obj\Debug\net9.0\Copy Student Class.AssemblyInfo.cs
+C:\Users\Meta Store\source\repos\Copy Student Class\Copy Student Class\obj\Debug\net9.0\Copy Student Class.csproj.CoreCompileInputs.cache
+C:\Users\Meta Store\source\repos\Copy Student Class\Copy Student Class\obj\Debug\net9.0\Copy Student Class.dll
+C:\Users\Meta Store\source\repos\Copy Student Class\Copy Student Class\obj\Debug\net9.0\refint\Copy Student Class.dll
+C:\Users\Meta Store\source\repos\Copy Student Class\Copy Student Class\obj\Debug\net9.0\Copy Student Class.pdb
+C:\Users\Meta Store\source\repos\Copy Student Class\Copy Student Class\obj\Debug\net9.0\Copy Student Class.genruntimeconfig.cache
+C:\Users\Meta Store\source\repos\Copy Student Class\Copy Student Class\obj\Debug\net9.0\ref\Copy Student Class.dll
