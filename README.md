@@ -1,79 +1,44 @@
-# Class-Student-Part-2
-# 🎓 Student Management System – Part 2
+# 🎓 Class-Student — Part 2
 
-A **C# Console Application** designed to practice and demonstrate **Object-Oriented Programming (OOP)** concepts through a simple Student and Course Management System.
+<p align="center"><strong>A C# Student and Course Management project focused on object-oriented programming.</strong></p>
 
-## 🚀 Features
+<p align="center">
+<img src="https://img.shields.io/badge/C%23-Programming-239120?style=for-the-badge&logo=csharp&logoColor=white" />
+<img src="https://img.shields.io/badge/Focus-OOP-6f42c1?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Collections-List%3CT%3E-0A7EA4?style=for-the-badge" />
+</p>
 
-* 👨‍🎓 Create and manage student information.
-* 📝 Enter Student Name, ID, Age, and Major.
-* 📚 Add multiple courses to a student.
-* ⏱️ Validate course hours to ensure they are at least 2 hours.
-* ✏️ Validate course names to prevent empty input.
-* 🔢 Validate numeric inputs using `int.TryParse()`.
-* 📋 Display student information and registered courses.
+## ✨ Features
+- Store student name, ID, age, and major.
+- Add multiple courses to a student.
+- Validate course names and minimum course hours.
+- Validate numeric input with `int.TryParse()`.
+- Display student details and enrolled courses.
 
-## 🧠 OOP Concepts Applied
+## 🧠 OOP concepts
+Classes & Objects · Encapsulation · Fields & Properties · Constructors · Copy Constructor · Access Modifiers · Object Composition · Generic Collections (`List<T>`) · Input Validation.
 
-* **Classes & Objects**
-* **Encapsulation**
-* **Properties & Fields**
-* **Constructors**
-* **Parameterized Constructor**
-* **Default Constructor**
-* **Copy Constructor**
-* **Access Modifiers**
-* **Object Composition**
-* **Generic Collections – `List<T>`**
-* **Methods**
-* **Input Validation**
-
-## 🛠️ Technologies
-
-* **C#**
-* **.NET**
-* **Console Application**
-
-## 📂 Main Classes
-
-### `Student`
-
-Responsible for storing student information and managing the student's courses.
-
-### `Course`
-
-Represents a course with its name and number of hours.
-
-## 🎯 Project Goal
-
-The goal of this project is to strengthen my understanding of **C# Object-Oriented Programming** and apply OOP concepts in a practical console application while improving code organization, validation, and problem-solving skills.
-
----
-
-🚀 **Part of my journey to becoming a Full Stack .NET Developer.**
-============================================================================================
+## 🧩 Class relationship
 ```mermaid
 classDiagram
-    class Student {
-        -string _Name
-        -int _Age
-        +string Name
-        +int Age
-        +int Id
-        +string Major
-        +List~Course~ ocourse
-        +Student()
-        +Student(string name, int age, string major)
-        +Student(Student oCopyStudent)
-        +Print() void
-        +AddCourse(Course course) void
-        +PrintCoursec() void
-    }
+ class Student {
+  +string Name
+  +int Age
+  +int Id
+  +string Major
+  +List~Course~ Courses
+  +AddCourse()
+  +Print()
+ }
+ class Course {
+  +string Name
+  +int Hours
+ }
+ Student "1" --> "0..*" Course : contains
+```
 
-    class Course {
-        +string Name
-        +int Hours
-        +Course(string name, int hours)
-    }
+## ▶️ Run
+Open the project in Visual Studio and run the console application, or use `dotnet run` from its project directory.
 
-    Student "1" -- "0..*" Course : contains
+## 👨‍💻 Author
+**Abdullah Mandour** · [GitHub](https://github.com/AbdullahMandour)
